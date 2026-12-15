@@ -6,3 +6,9 @@ sift_pull.cpp
 *.png
 scripts/
 *.jpg
+# local junk (do not commit build output or editor files)
+.DS_Store
+*.pyc
+__pycache__/
+nohup.out
+*.gch
